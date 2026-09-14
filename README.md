@@ -1,12 +1,12 @@
 # Loreforge — Frontend
 
 Next.js (App Router) + TypeScript frontend for Loreforge, a digital game-item
-marketplace: a landing page, login, a paginated/filterable product grid, product
-details with a Buy button, a purchase receipt, order history, and a profile page
-(account info, password change, recent activity). Talks to the FastAPI backend in
-the sibling `backend/` repo. Built for a Tamatem technical assessment — the
-consumer-facing brand is original and unrelated to Tamatem's own branding; see
-`../ROADMAP.md` for the assignment this satisfies.
+marketplace: a landing page, login, a paginated/searchable/filterable product grid,
+product details with a Buy button, a printable purchase receipt, order history, and
+a profile page (account info, password change, recent activity). Talks to the
+FastAPI backend in the sibling `backend` repo. Built for a Tamatem technical
+assessment — the consumer-facing brand ("Loreforge") is original and unrelated to
+Tamatem's own branding.
 
 ## Setup & run
 
@@ -20,8 +20,9 @@ npm install
 npm run dev
 ```
 
-Open `http://localhost:3000`. Log in with whatever user you seeded on the backend
-(e.g. `python -m scripts.seed_user demo@tamatem.co password123` from `backend/`).
+Open `http://localhost:3000`. The backend's `docker compose up` seeds a demo login
+automatically — `demo@tamatem.co` / `password123` — so there's nothing extra to run
+here.
 
 ```bash
 npm run build && npm start   # production build
